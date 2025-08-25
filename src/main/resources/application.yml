@@ -5,11 +5,10 @@ spring:
     active: ${SPRING_PROFILES_ACTIVE:local}
 
 logging:
-  pattern:
-    console: "%clr(%d{HH:mm:ss.SSS}){faint} %clr(${LOG_LEVEL_PATTERN:-%5p}) %clr([%15.15t]){faint} %clr(%-40.40logger{39}){cyan} %clr(:){faint} %m%n%wEx"
+  structured:
+    format:
+      console: ecs
   level:
-    kr.co.hohou.structuredlogging: DEBUG
-    org.springframework: INFO
     root: INFO
 
 management:
